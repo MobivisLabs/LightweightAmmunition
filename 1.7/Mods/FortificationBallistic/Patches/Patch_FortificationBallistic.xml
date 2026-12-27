@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>Mobivis.LightweightAmmunition</modId>
+    <key>EnableFortificationBallistic</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+      <!-- Flak 43 turret: Steel to Ammunition_Steel -->
+      <li MayRequire="Mobivis.LightweightAmmunition" Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="DMSE_Turret_LegacyFlak"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter/thingDefs/li[text()="Steel"]</xpath>
+        <value>
+          <li>Ammunition_Steel</li>
+        </value>
+      </li>
+    </caseTrue>
+  </Operation>
+
+</Patch>

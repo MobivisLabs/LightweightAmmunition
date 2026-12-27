@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+  <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>Mobivis.LightweightAmmunition</modId>
+    <key>EnableKa52Turrets</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+
+      <!-- 30mm_2A42_Cannon: Steel to Ammunition_Steel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="30mm_2A42_Cannon"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Steel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- 30mm_2A42_3UOF8_Cannon: Steel to Ammunition_Steel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="30mm_2A42_3UOF8_Cannon"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Steel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_S8KO_Rocket: Steel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_S8KO_Rocket"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_S8KO_Rocket_20X: Steel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_S8KO_Rocket_20X"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_S13OF_Rocket: Chemfuel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_S13OF_Rocket"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_S13OF_Rocket_5X: Chemfuel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_S13OF_Rocket_5X"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_Vikhr: Chemfuel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_Vikhr"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- KA52_Igla: Chemfuel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="KA52_Igla"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+      <!-- FlareLauncher_Base: Chemfuel to Ammunition_Chemfuel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/Vehicles.VehicleTurretDef[defName="FlareLauncher_Base"]/ammunition/thingDefs</xpath>
+        <value>
+          <thingDefs>
+            <li>Ammunition_Chemfuel</li>
+          </thingDefs>
+        </value>
+      </Operation>
+
+    </caseTrue>
+  </Operation>
+
+</Patch>

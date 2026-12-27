@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortification - Ballistic</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Flak 43 turret: Steel to Ammunition_Steel -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="DMSE_Turret_LegacyFlak"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter/thingDefs/li[text()="Steel"]</xpath>
+          <value>
+            <li>Ammunition_Steel</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

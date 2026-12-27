@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+  <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>Mobivis.LightweightAmmunition</modId>
+    <key>EnableDTTurrets</key>
+    <defaultValue>true</defaultValue>
+    <caseTrue>
+
+      <!-- Mounted DP-28 Turret: Steel to Ammunition_Steel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="Turret_DP28MG"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter</xpath>
+        <value>
+          <fuelFilter>
+            <thingDefs>
+              <li>Ammunition_Steel</li>
+            </thingDefs>
+          </fuelFilter>
+        </value>
+      </Operation>
+
+      <!-- DP-28 Complex: Steel to Ammunition_Steel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="Turret_DP28MG_Complex"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter</xpath>
+        <value>
+          <fuelFilter>
+            <thingDefs>
+              <li>Ammunition_Steel</li>
+            </thingDefs>
+          </fuelFilter>
+        </value>
+      </Operation>
+
+      <!-- Kord Complex: Steel to Ammunition_Steel -->
+      <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="Turret_Kord_Complex"]/comps/li[@Class="CompProperties_Refuelable"]/fuelFilter</xpath>
+        <value>
+          <fuelFilter>
+            <thingDefs>
+              <li>Ammunition_Steel</li>
+            </thingDefs>
+          </fuelFilter>
+        </value>
+      </Operation>
+
+    </caseTrue>
+  </Operation>
+
+</Patch>

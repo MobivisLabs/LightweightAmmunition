@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Normal</success>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/XmlExtensions.SettingsMenuDef[defName="LightweightAmmunitionSettings"]/settings/li[@Class="XmlExtensions.Setting.CollapsibleSettings"]/settings/li[tag="Ka52Tag"]/settings</xpath>
+                <value>
+
+                    <!-- Checkbox for this tweak mod -->
+                    <li Class="XmlExtensions.Setting.Checkbox">
+                        <label>Rimthunder - KA52 Turrets</label>
+                        <key>EnableKa52Turrets</key>
+                        <defaultValue>true</defaultValue>
+                    </li>
+
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>

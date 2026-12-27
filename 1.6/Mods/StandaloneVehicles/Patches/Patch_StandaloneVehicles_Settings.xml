@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Normal</success>
+        <operations>
+            <!-- Step 1: Create the group with the tag -->
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/XmlExtensions.SettingsMenuDef[defName="LightweightAmmunitionSettings"]/settings/li[@Class="XmlExtensions.Setting.CollapsibleSettings"]</xpath>
+                <value>
+                    <li Class="XmlExtensions.Setting.Group">
+                        <tag>StandaloneVehiclesTag</tag>
+                        <label>Standalone Vehicles</label>
+                        <settings>
+                            <!-- Step 2: Add checkbox inside the group -->
+                            <li Class="XmlExtensions.Setting.Checkbox">
+                                <label>Standalone Vehicles</label>
+                                <key>EnableStandaloneVehiclesTurrets</key>
+                                <defaultValue>true</defaultValue>
+                            </li>
+                        </settings>
+                    </li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+</Patch>
