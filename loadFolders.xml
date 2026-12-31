@@ -58,6 +58,7 @@
     <li IfModNotActive="imranfish.xmlextensions">1.7/DefaultPatches</li>
     <!-- XML Extensions -->
     <li IfModActive="imranfish.xmlextensions">1.6/XMLExtensions</li>
+    <li IfModActive="imranfish.xmlextensions">1.7/XMLExtensions</li>
 
     <!-- Core Turrets -->
     <li IfModActive="imranfish.xmlextensions">1.6/Mods/CoreTurrets</li>
@@ -104,4 +105,4 @@
     <!-- Fortification - Ballistic -->
     <li IfModActiveAll="imranfish.xmlextensions,Aoba.Fortification.Ballistic">1.7/Mods/FortificationBallistic</li>
   </v1.7>
-</loadFolders>
+</loadFolders>

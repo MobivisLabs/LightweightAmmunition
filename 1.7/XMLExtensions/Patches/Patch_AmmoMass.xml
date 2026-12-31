@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="XmlExtensions.OptionalPatch">
+        <modId>Mobivis.LightweightAmmunition</modId>
+        <key>LWAEnableMassSettings</key>
+        <defaultValue>true</defaultValue>
+        <caseTrue>
+
+            <Operation Class="XmlExtensions.UseSettings">
+                <modId>Mobivis.LightweightAmmunition</modId>
+                <keys>
+                    <li>LWASteelAmmoMass</li>
+                    <li>LWAUraniumAmmoMass</li>
+                    <li>LWAPlasteelAmmoMass</li>
+                    <li>LWAChemfuelAmmoMass</li>
+                </keys>
+                <defaultValues>
+                    <li>0.025</li>
+                    <li>0.1</li>
+                    <li>0.02</li>
+                    <li>0.025</li>
+                </defaultValues>
+                <apply>
+
+                    <Operation Class="PatchOperationSequence">
+                        <success>Normal</success>
+                        <operations>
+
+                            <!-- Steel Ammo Mass -->
+                            <li Class="PatchOperationReplace">
+                                <xpath>/Defs/ThingDef[defName="Ammunition_Steel"]/statBases/Mass</xpath>
+                                <value>
+                                    <Mass>{LWASteelAmmoMass}</Mass>
+                                </value>
+                            </li>
+
+                            <!-- Uranium Ammo Mass -->
+                            <li Class="PatchOperationReplace">
+                                <xpath>/Defs/ThingDef[defName="Ammunition_Uranium"]/statBases/Mass</xpath>
+                                <value>
+                                    <Mass>{LWAUraniumAmmoMass}</Mass>
+                                </value>
+                            </li>
+
+                            <!-- Plasteel Ammo Mass -->
+                            <li Class="PatchOperationReplace">
+                                <xpath>/Defs/ThingDef[defName="Ammunition_Plasteel"]/statBases/Mass</xpath>
+                                <value>
+                                    <Mass>{LWAPlasteelAmmoMass}</Mass>
+                                </value>
+                            </li>
+
+                            <!-- Chemfuel Ammo Mass -->
+                            <li Class="PatchOperationReplace">
+                                <xpath>/Defs/ThingDef[defName="Ammunition_Chemfuel"]/statBases/Mass</xpath>
+                                <value>
+                                    <Mass>{LWAChemfuelAmmoMass}</Mass>
+                                </value>
+                            </li>
+
+                        </operations>
+                    </Operation>
+
+                </apply>
+            </Operation>
+
+        </caseTrue>
+    </Operation>
+
+</Patch>
